@@ -22,6 +22,12 @@ Sistema de gestão que estou construindo para praticar Clean Architecture.
 
 C#, .NET 10, Entity Framework Core, PostgreSQL, React e TypeScript.
 
+### [Chronos Pomodoro](https://github.com/SauloFGF/chronos-pomodoro)
+
+Cronômetro Pomodoro com tempos configuráveis e histórico de tarefas. Fiz como projeto de estudo de React. [Dá para testar aqui](https://chronos-pomodoro-rouge.vercel.app/).
+
+React 19, TypeScript, Vite, React Router e Web Workers.
+
 ### Telegram VIP Manager
 
 Projeto pessoal para gerenciar grupos VIP do Telegram, com pagamento por PIX.
